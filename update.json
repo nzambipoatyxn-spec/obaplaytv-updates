@@ -1,7 +1,7 @@
 {
-  "version_code": 2,
-  "version_name": "1.1.0",
-  "download_url": "https://github.com/nzambipoatyxn-spec/oba-play-tv/releases/download/v1.1.0/ObaPlayTV-1.1.0-release.apk",
+  "version_code": 3,
+  "version_name": "1.2.0",
+  "download_url": "https://github.com/nzambipoatyxn-spec/oba-play-tv/releases/download/v1.2.0/ObaPlayTV-1.2.0-release.apk",
   "force_update": false,
-  "message": "Diagnostic réseau en temps réel, amélioration du clavier de recherche, test de connexion dans les paramètres."
+  "message": "Refonte des icônes de l'application et amélioration du système de mise à jour."
 }
